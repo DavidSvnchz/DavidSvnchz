@@ -71,5 +71,7 @@
 <br>
 
 <p align="center">
+<a href="#/">
   <img src="https://capsule-render.vercel.app/api?type=waving&color=9B30FF&height=110&section=footer" width="100%" alt="">
+</a>
 </p>
