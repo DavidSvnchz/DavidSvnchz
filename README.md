@@ -55,13 +55,17 @@
 ## ✦ Tecnologías
 
 <p>
+<a href="#/">
   <img src="https://skillicons.dev/icons?i=html,css,js,nodejs,python,redis,vercel,git,github,vscode&theme=dark" alt="HTML, CSS, JavaScript, Node.js, Python, Redis, Vercel, Git, GitHub, VS Code">
+</a>
 </p>
 
 **Aprendiendo ahora**
 
 <p>
+<a href="#/">
   <img src="https://skillicons.dev/icons?i=ts,postgres,docker&theme=dark" alt="TypeScript, PostgreSQL, Docker">
+</a>
 </p>
 
 <br>
