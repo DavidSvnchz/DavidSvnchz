@@ -1,5 +1,7 @@
 <p align="center">
+<a href="#/">
   <img src="img/banner.png" alt="David Sánchez, desarrollador web en formación" width="100%">
+</a> 
 </p>
 
 <p align="center">
